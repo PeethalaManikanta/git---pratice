@@ -1,2 +1,3 @@
 Hello Git ...!
 this is my first Git file.
+learning git by mani
